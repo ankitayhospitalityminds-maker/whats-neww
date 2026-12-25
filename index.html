@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What’s Neww: news from India and the world</title>
+<meta name="description" content="The stories moving India and the world: politics, business, technology, entertainment, sports, lifestyle, science and viral, each linked to its source.">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23C4161C'/%3E%3Cpath d='M4 8h4l3 11 3-11h4l3 11 3-11h4l-5 17h-4l-3-10-3 10H9z' fill='%23FFFFFF'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,100..900&family=Source+Serif+4:opsz,wght@8..60,400..800&family=Schibsted+Grotesk:ital,wght@0,400..800;1,400&display=swap">
+<link rel="stylesheet" href="css/style.css?v=10">
+<!-- Libraries are deferred and optional: if a CDN is unreachable the site still renders and works, without motion. -->
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/Flip.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script defer src="js/stories.js?v=10"></script>
+<script defer src="js/art.js?v=10"></script>
+<script defer src="js/photos.js?v=10"></script>
+<script defer src="js/main.js?v=10"></script>
+</head>
+<body>
+<a class="skip" href="#feed">Skip to stories</a>
+<div id="defs"></div>
+
+<div class="ticker" role="region" aria-label="Breaking news">
+  <strong class="ticker__tag">Breaking</strong>
+  <div class="ticker__view"><div class="ticker__track"></div></div>
+  <button class="ticker__pause" type="button" aria-pressed="false" aria-label="Pause ticker"><i aria-hidden="true"></i></button>
+</div>
+
+<header class="bar">
+  <a class="bar__brand" href="#top" data-go>What’s Neww</a>
+  <nav class="bar__nav" id="nav" aria-label="Main">
+    <a href="#feed" data-go>Stories</a>
+    <a href="#trending" data-go>Trending</a>
+    <a href="#numbers" data-go>In numbers</a>
+    <a href="#orbit" data-go>Long read</a>
+    <a href="#desks" data-go>Sections</a>
+  </nav>
+  <button class="bar__search" type="button" data-search>Search</button>
+  <button class="bar__menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+</header>
+
+<main id="top">
+  <section class="front" aria-labelledby="mast">
+    <h1 class="mast" id="mast" aria-label="What’s Neww"></h1>
+    <div class="hero" role="group" aria-label="Top stories"></div>
+    <div class="front__foot">
+      <p class="edition"></p>
+      <button class="hero__pause" type="button" aria-pressed="false">Pause</button>
+    </div>
+  </section>
+
+  <section class="feed" id="feed" aria-labelledby="feed-h">
+    <div class="feed__head">
+      <h2 class="stretch" id="feed-h">All the news</h2>
+      <div class="region" role="group" aria-label="Region">
+        <button type="button" data-region="all" aria-pressed="true">Everywhere</button>
+        <button type="button" data-region="india" aria-pressed="false">India</button>
+        <button type="button" data-region="world" aria-pressed="false">World</button>
+      </div>
+    </div>
+    <div class="chips" role="group" aria-label="Filter by category"></div>
+    <p class="sr" id="feed-status" role="status"></p>
+    <div class="grid"></div>
+    <button class="more" type="button"></button>
+  </section>
+
+  <section class="trend" id="trending" aria-labelledby="trend-h">
+    <div class="trend__head">
+      <h2 class="stretch" id="trend-h">Live trending</h2>
+      <p>What people are looking up, ranked by the latest day of Wikipedia page views.</p>
+      <div class="region region--dark" role="group" aria-label="Trending in">
+        <button type="button" data-trend="india" aria-pressed="true">India</button>
+        <button type="button" data-trend="world" aria-pressed="false">Worldwide</button>
+      </div>
+      <p class="trend__stamp" role="status"></p>
+    </div>
+    <ol class="trend__list"></ol>
+  </section>
+
+  <section class="nums" id="numbers" aria-labelledby="nums-h">
+    <div class="nums__view" tabindex="0" role="group" aria-label="The news in numbers, scrolls sideways">
+      <div class="nums__track">
+        <h2 id="nums-h" class="nums__title">The news<br>in numbers</h2>
+      </div>
+    </div>
+  </section>
+
+  <section class="orbit" id="orbit" aria-labelledby="orbit-h">
+    <div class="orbit__stage">
+      <div class="orbit__sky" aria-hidden="true"></div>
+      <div class="orbit__stars" aria-hidden="true"></div>
+      <p class="orbit__alt" aria-hidden="true"><b>450</b><span>km</span></p>
+      <svg class="orbit__hills" viewBox="0 0 1600 400" preserveAspectRatio="none" aria-hidden="true"><path d="M0 190Q240 90 520 170T1080 130T1600 180V400H0Z" fill="#0B6E9E"/><path d="M0 270Q300 170 700 250T1600 230V400H0Z" fill="#14122B"/></svg>
+      <svg class="orbit__rocket" viewBox="0 0 200 620" aria-hidden="true">
+        <g class="orbit__flame"><path d="M58 400L20 610L100 560L180 610L142 400Z" fill="#FF3F8E"/><path d="M76 400L62 540L100 510L138 540L124 400Z" fill="#FFE14D"/></g>
+        <path d="M100 0Q152 74 152 160V400H48V160Q48 74 100 0Z" fill="#F1F2F6"/><path d="M100 0Q152 74 152 160V400H112V120Q112 50 100 0Z" fill="#14122B" opacity=".16"/>
+        <path d="M48 300L4 390V420L48 400ZM152 300L196 390V420L152 400Z" fill="#FF8A1F"/><path d="M48 210H152V228H48ZM48 340H152V352H48Z" fill="#14122B"/><circle cx="100" cy="136" r="20" fill="#FF3F8E"/><path d="M64 400H136L144 424H56Z" fill="#14122B"/>
+      </svg>
+      <div class="orbit__copy">
+        <div class="orbit__step"><h2 id="orbit-h">The year a private Indian rocket reached orbit</h2><p>18 July 2026, Sriharikota. Vikram-1 leaves the ground for the first time.</p></div>
+        <div class="orbit__step"><h3>Fifteen minutes up</h3><p>On its first flight, Skyroot’s rocket climbs to about 450 km carrying small technology demonstrators.</p></div>
+        <div class="orbit__step"><h3>Third country to do it</h3><p>Only the United States and China had private orbital launchers before. A larger Vikram-2 is planned for 2027.</p><a class="btn" href="#story/skyroot">Read the story</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="desks" id="desks" aria-labelledby="desks-h">
+    <div class="desks__head"><h2 class="desks__h" id="desks-h">Top news by section</h2><button class="desks__all" type="button" data-desk="all"></button></div>
+    <div class="sec"><article class="sec__lead"></article><div class="sec__side"><ul></ul></div><ul class="sec__row"></ul></div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot__head">
+    <p class="foot__logo">What’s Neww</p>
+    <p>News from India and the world, kept short.</p>
+    <a class="btn" href="#top" data-go>Back to top</a>
+  </div>
+  <div class="foot__top">
+    <nav class="foot__col" aria-label="Sections"><h3>Sections</h3><ul class="foot__desks"></ul></nav>
+    <nav class="foot__col" aria-label="Explore"><h3>Explore</h3>
+      <ul class="foot__links"><li><a href="#feed" data-go>All the news</a></li><li><a href="#trending" data-go>Live trending</a></li><li><a href="#numbers" data-go>The news in numbers</a></li><li><a href="#orbit" data-go>Long read: Vikram-1</a></li><li><button type="button" data-search>Search stories</button></li></ul>
+    </nav>
+    <div class="foot__col"><h3>Before you go</h3><ul class="foot__picks"></ul></div>
+    <div class="foot__col foot__about"><h3>About</h3><p>Every story is summarised from published reporting, with the original source linked inside. Trending data comes from Wikimedia page views.</p></div>
+  </div>
+  <details class="credits"><summary>Photo credits</summary><p>Photos are openly licensed file pictures, not images of the events reported.</p><ul></ul></details>
+  <p class="foot__base">What’s Neww is a project of <a href="../index.html">The Change Media</a></p>
+</footer>
+
+<dialog class="reader" aria-labelledby="reader-h">
+  <div class="reader__scroll" data-lenis-prevent tabindex="-1"></div>
+</dialog>
+
+<dialog class="search" aria-label="Search stories">
+  <form method="dialog" class="search__form">
+    <label for="q">Search this edition</label>
+    <div><input id="q" type="search" autocomplete="off" placeholder="Try “crore”, “orbit” or “truce”"><button type="submit">Close</button></div>
+  </form>
+  <ul class="search__out" data-lenis-prevent></ul>
+</dialog>
+
+<noscript><p class="noscript">What’s Neww needs JavaScript to load its stories. Please turn it on and refresh.</p></noscript>
+</body>
+</html>
